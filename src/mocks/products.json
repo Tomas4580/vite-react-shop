@@ -1,0 +1,119 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Detergente Cif",
+      "description": "Desengrasante Cif 500cc",
+      "price": 1000,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Detergente",
+      "thumbnail": "https://ddf.com.ar/cdn/shop/products/CifBioActiveLimon300ml.png?v=1628453505&width=1445",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Detergente Cif",
+      "description": "Desengrasante Cif 500cc",
+      "price": 549,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Detergente",
+      "thumbnail": "https://ddf.com.ar/cdn/shop/products/CifBioActiveLimon300ml.png?v=1628453505&width=1445",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Balde",
+      "description": "Desengrasante Cif 500cc",
+      "price": 54,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Balde",
+      "thumbnail": "https://imgs.search.brave.com/4pkaBxaxYHYsB8ft7nvz_fLD2vrTW-Q8RL_TKiTspeQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taW5l/Y3JhZnQud2lraS9p/bWFnZXMvTWlsa19C/dWNrZXRfSkUyX0JF/Mi5wbmc_OTlmZjE",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Detergente Cif",
+      "description": "Desengrasante Cif 500cc",
+      "price": 1000,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Detergente",
+      "thumbnail": "https://ddf.com.ar/cdn/shop/products/CifBioActiveLimon300ml.png?v=1628453505&width=1445",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Detergente Cif",
+      "description": "Desengrasante Cif 500cc",
+      "price": 549,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Detergente",
+      "thumbnail": "https://ddf.com.ar/cdn/shop/products/CifBioActiveLimon300ml.png?v=1628453505&width=1445",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Balde",
+      "description": "Desengrasante Cif 500cc",
+      "price": 54,
+      "discountPercentage": 12.96,
+      "rating": 4.69,
+      "stock": 94,
+      "brand": "Cif",
+      "category": "Balde",
+      "thumbnail": "https://imgs.search.brave.com/4pkaBxaxYHYsB8ft7nvz_fLD2vrTW-Q8RL_TKiTspeQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taW5l/Y3JhZnQud2lraS9p/bWFnZXMvTWlsa19C/dWNrZXRfSkUyX0JF/Mi5wbmc_OTlmZjE",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/1/1.jpg",
+        "https://cdn.dummyjson.com/product-images/1/2.jpg",
+        "https://cdn.dummyjson.com/product-images/1/3.jpg",
+        "https://cdn.dummyjson.com/product-images/1/4.jpg",
+        "https://cdn.dummyjson.com/product-images/1/thumbnail.jpg"
+      ]
+    }
+  ]
+}
+

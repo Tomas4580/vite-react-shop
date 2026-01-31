@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "image": "https://imgs.search.brave.com/imMPsg1-6CD4adg7Ck-GOPxH5yViI4Xg6rd5szXTSVw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvcHJl/dmlld3MvMDA4Lzkx/NS85Mzgvbm9uXzJ4/L2hvcml6b250YWwt/YmFubmVyLXdpdGgt/aW1hZ2Utb2YtY2xl/YW5pbmctcHJvZHVj/dHMtc29hcC1idWJi/bGVzLWhvbWUtb3It/b2ZmaWNlLXBsdW1i/aW5nLWFkdmVydGlz/aW5nLXNhbGUtb2Yt/Y2xlYW5pbmctcHJv/ZHVjdHMtZWRpdGFi/bGUtdGV4dC12ZWN0/b3IuanBn",
+    "alt": "Promoción 1"
+  },
+  {
+    "id": 2,
+    "image": "https://imgs.search.brave.com/C_GHA7Kf0KYNMezTV4NW34sk-DILrwPjn-ry0UYiPfE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/dmVjdG9yLXByZW1p/dW0vcGxhbnRpbGxh/LWJhbm5lci13ZWIt/c2VydmljaW8tbGlt/cGllemEtcHJvZmVz/aW9uYWxfMTAzMzc5/MC04OTE2LmpwZz9z/ZW10PWFpc19oeWJy/aWQmdz03NDA",
+    "alt": "Promoción 2"
+  },
+  {
+    "id": 3,
+    "image": "https://imgs.search.brave.com/-XddGCdq9EBS18YaE4FHW9R8DADAcpu4GU5lvycxcdI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdC5k/ZXBvc2l0cGhvdG9z/LmNvbS8xMDA1NTYz/LzM0MTgvaS80NTAv/ZGVwb3NpdHBob3Rv/c18zNDE4NTU1MS1z/dG9jay1waG90by1j/bGVhbmluZy1wcm9k/dWN0cy5qcGc",
+    "alt": "Promoción 3"
+  }
+]

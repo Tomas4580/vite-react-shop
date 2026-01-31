@@ -1,0 +1,29 @@
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 700;
+  gap: 1rem;
+  background-color: #2c2c2c;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.filters > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.filters input[type="range"] {
+  width: 180px;
+  cursor: pointer;
+}
+.filters select {
+  width: 180px;
+  padding: 6px 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: black;
+  cursor: pointer;
+}
